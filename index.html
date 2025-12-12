@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waddo Clinic | Best Ayurvedic Doctor in Hubli - Dr. Naveed Waddo</title>
+    <meta name="description" content="Visit Waddo Clinic in Keshawapur, Hubli for authentic Ayurvedic treatments. Dr. Naveed Waddo offers expert consultation, Panchakarma, and general medicine. Rated 4.6/5.">
+    <meta name="keywords" content="Ayurveda Hubli, Dr Naveed Waddo, Keshawapur clinic, Panchakarma Hubli, Ayurvedic Doctor Hubli, Waddo Clinic">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emerald: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#10B981', // Primary
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                            950: '#022c22',
+                        },
+                        stone: {
+                            50: '#fafaf9',
+                            100: '#f5f5f4',
+                            200: '#e7e5e4',
+                            300: '#d6d3d1',
+                            600: '#57534e',
+                            800: '#292524',
+                            900: '#1c1917',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#d97706', // Warm Gold
+                            600: '#b45309',
+                        },
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "url('https://www.transparenttextures.com/patterns/cubes.png')",
+                        'nature-gradient': 'linear-gradient(135deg, #064e3b 0%, #047857 100%)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles for Animations -->
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+        }
+        .glass-dark {
+            background: rgba(20, 20, 20, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Floating Particles Animation */
+        .particle {
+            position: absolute;
+            background: rgba(16, 185, 129, 0.15);
+            border-radius: 50%;
+            animation: float 25s infinite linear;
+        }
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+            50% { opacity: 0.6; }
+            100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+        }
+        
+        /* Mobile Menu Transition */
+        #mobile-menu {
+            transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+        #mobile-menu.open {
+            max-height: 400px;
+            opacity: 1;
+        }
+        
+        .btn-gradient {
+            background-image: linear-gradient(to right, #059669, #047857);
+            transition: all 0.3s ease;
+        }
+        .btn-gradient:hover {
+            background-image: linear-gradient(to right, #047857, #064e3b);
+            box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.3);
+        }
+    </style>
+
+    <!-- SEO Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Waddo Clinic - Ayurvedic Excellence Hubli",
+      "image": "https://placehold.co/600x400/10B981/ffffff?text=Waddo+Clinic",
+      "url": "https://waddoclinic.com",
+      "telephone": "+919999999999",
+      "priceRange": "₹350 - ₹3500",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Opposite Royal Enfield Showroom, Keshawapur",
+        "addressLocality": "Hubli",
+        "addressRegion": "Karnataka",
+        "postalCode": "580023",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 15.3647,
+        "longitude": 75.1240
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "18:00",
+            "closes": "22:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Sunday",
+          "opens": "11:00",
+          "closes": "13:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.6",
+        "reviewCount": "39"
+      }
+    }
+    </script>
+</head>
+<body class="font-sans text-stone-800 bg-stone-50 overflow-x-hidden selection:bg-emerald-200 selection:text-emerald-900">
+
+    <!-- Sticky Booking Button (Mobile) -->
+    <a href="https://wa.me/919999999999?text=Hi%20Dr.%20Waddo,%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" class="fixed bottom-6 right-6 z-50 btn-gradient text-white p-4 rounded-full shadow-lg md:hidden flex items-center justify-center transition-transform hover:scale-110 border border-emerald-400/30">
+        <i data-lucide="message-circle" class="w-6 h-6"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-40 transition-all duration-300 py-4 px-6 glass-card top-0">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 bg-gradient-to-br from-emerald-600 to-emerald-800 rounded-lg flex items-center justify-center text-white font-serif font-bold text-xl shadow-lg group-hover:shadow-emerald-200 transition-all">W</div>
+                <div>
+                    <span class="font-serif font-bold text-xl text-stone-900 block leading-none">Waddo Clinic</span>
+                    <span class="text-xs text-emerald-700 font-bold tracking-widest">AYURVEDA HUBLI</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center gap-8 font-medium text-sm text-stone-600">
+                <a href="#home" class="hover:text-emerald-700 transition-colors">Home</a>
+                <a href="#about" class="hover:text-emerald-700 transition-colors">About</a>
+                <a href="#doctor" class="hover:text-emerald-700 transition-colors">Doctor</a>
+                <a href="#services" class="hover:text-emerald-700 transition-colors">Services</a>
+                <a href="#contact" class="hover:text-emerald-700 transition-colors">Contact</a>
+                <a href="https://wa.me/919999999999?text=Book%20Appointment" class="px-6 py-2.5 btn-gradient text-white rounded-full transition-all shadow-md flex items-center gap-2">
+                    <i data-lucide="calendar" class="w-4 h-4"></i>
+                    Book Now
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menu-btn" class="md:hidden text-stone-700 focus:outline-none">
+                <i data-lucide="menu" class="w-7 h-7"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-stone-50/95 backdrop-blur-md border-t border-stone-200 mt-4 rounded-xl shadow-xl">
+            <div class="flex flex-col p-4 gap-4 text-center font-medium">
+                <a href="#home" class="py-2 text-stone-700 hover:text-emerald-700" onclick="toggleMenu()">Home</a>
+                <a href="#about" class="py-2 text-stone-700 hover:text-emerald-700" onclick="toggleMenu()">About</a>
+                <a href="#services" class="py-2 text-stone-700 hover:text-emerald-700" onclick="toggleMenu()">Services</a>
+                <a href="#contact" class="py-2 text-stone-700 hover:text-emerald-700" onclick="toggleMenu()">Contact</a>
+                <a href="https://wa.me/919999999999" class="py-3 bg-emerald-100 text-emerald-800 rounded-lg">Book Appointment</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-gradient-to-br from-stone-50 via-emerald-50/50 to-stone-100">
+        <!-- Animated Particles -->
+        <div id="particles-container"></div>
+        
+        <!-- Decorative Background Blur -->
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-emerald-100/40 to-transparent blur-3xl -z-10"></div>
+
+        <div class="max-w-7xl mx-auto px-6 relative z-10 text-center">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-emerald-100 text-emerald-800 text-xs font-bold tracking-wider mb-6 reveal shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                OPEN TODAY UNTIL 10 PM
+            </div>
+            
+            <h1 class="font-serif text-4xl md:text-6xl lg:text-7xl text-stone-900 font-bold leading-tight mb-6 reveal">
+                Authentic Ayurvedic Healing <br class="hidden md:block" /> 
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-700 via-emerald-600 to-gold-600">in the Heart of Hubli</span>
+            </h1>
+            
+            <p class="text-stone-600 text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed reveal font-light">
+                Experience holistic wellness with <strong class="text-stone-800">Dr. Naveed Waddo</strong>. Combining 8+ years of ancient wisdom with modern diagnostics at Keshawapur’s most trusted clinic.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 reveal">
+                <a href="https://wa.me/919999999999" class="w-full sm:w-auto px-8 py-4 btn-gradient text-white rounded-full font-medium transition-all flex items-center justify-center gap-2 shadow-emerald-200/50 shadow-lg">
+                    <i data-lucide="message-circle" class="w-5 h-5"></i>
+                    Book via WhatsApp
+                </a>
+                <a href="tel:+919999999999" class="w-full sm:w-auto px-8 py-4 bg-white hover:bg-stone-50 text-stone-800 border border-stone-200 rounded-full font-medium transition-all shadow-sm hover:shadow-md flex items-center justify-center gap-2">
+                    <i data-lucide="phone" class="w-5 h-5 text-emerald-600"></i>
+                    Call Clinic
+                </a>
+            </div>
+
+            <!-- Social Proof -->
+            <div class="mt-12 flex items-center justify-center gap-8 text-sm text-stone-500 reveal">
+                <div class="flex items-center gap-2 bg-white/60 px-4 py-2 rounded-full border border-stone-100 shadow-sm backdrop-blur-sm">
+                    <div class="flex text-gold-500">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star-half" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <span class="font-bold text-stone-800">4.6/5</span> <span class="hidden sm:inline">on JustDial</span>
+                </div>
+                <div class="h-4 w-px bg-stone-300 hidden sm:block"></div>
+                <div class="font-medium text-emerald-800">1000+ Patients Healed</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-12 bg-nature-gradient text-white relative overflow-hidden shadow-inner">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div class="max-w-7xl mx-auto px-6 relative z-10 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div class="reveal">
+                <div class="text-4xl font-serif font-bold text-gold-400 mb-1">8+</div>
+                <div class="text-sm opacity-90 font-light tracking-wide">Years Experience</div>
+            </div>
+            <div class="reveal">
+                <div class="text-4xl font-serif font-bold text-gold-400 mb-1">39+</div>
+                <div class="text-sm opacity-90 font-light tracking-wide">5-Star Reviews</div>
+            </div>
+            <div class="reveal">
+                <div class="text-4xl font-serif font-bold text-gold-400 mb-1">1000+</div>
+                <div class="text-sm opacity-90 font-light tracking-wide">Happy Patients</div>
+            </div>
+            <div class="reveal">
+                <div class="text-4xl font-serif font-bold text-gold-400 mb-1">95%</div>
+                <div class="text-sm opacity-90 font-light tracking-wide">Success Rate</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white relative">
+        <div class="absolute top-0 left-0 w-full h-24 bg-gradient-to-b from-stone-50 to-white"></div>
+        <div class="max-w-7xl mx-auto px-6 relative">
+            <div class="flex flex-col lg:flex-row items-center gap-12 lg:gap-20">
+                <div class="lg:w-1/2 relative reveal">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-emerald-100/50 rounded-full z-0"></div>
+                    <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-gold-400/10 rounded-full z-0"></div>
+                    <img src="https://placehold.co/600x450/064e3b/FFFFFF/png?text=Waddo+Clinic+Interior" alt="Waddo Clinic Interior" class="relative z-10 rounded-2xl shadow-xl w-full object-cover h-[450px] border border-stone-100">
+                </div>
+                <div class="lg:w-1/2 reveal">
+                    <span class="text-emerald-700 font-bold tracking-widest text-xs uppercase mb-2 block">Our Philosophy</span>
+                    <h2 class="font-serif text-3xl md:text-5xl text-stone-900 font-bold mb-6">Bridging Ancient Wisdom <br>& Modern Care</h2>
+                    <p class="text-stone-600 mb-6 leading-relaxed">
+                        Located conveniently in <strong class="text-stone-800">Keshawapur</strong>, Waddo Clinic stands as a beacon of authentic Ayurvedic healthcare. We believe in treating the root cause of ailments, not just the symptoms, restoring your body's natural balance.
+                    </p>
+                    <p class="text-stone-600 mb-8 leading-relaxed">
+                        Under the guidance of Dr. Naveed Waddo, our facility offers a serene environment where traditional <em class="text-emerald-800 not-italic font-medium">Nadi Pariksha</em> meets modern diagnostic clarity.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-4 group">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white transition-colors"><i data-lucide="check" class="w-4 h-4"></i></div>
+                            <span class="text-stone-700 font-medium">Hygienic Panchakarma Facility</span>
+                        </li>
+                        <li class="flex items-center gap-4 group">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white transition-colors"><i data-lucide="check" class="w-4 h-4"></i></div>
+                            <span class="text-stone-700 font-medium">Affordable Consultation (₹350)</span>
+                        </li>
+                        <li class="flex items-center gap-4 group">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 flex items-center justify-center text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white transition-colors"><i data-lucide="check" class="w-4 h-4"></i></div>
+                            <span class="text-stone-700 font-medium">Opposite Royal Enfield Showroom</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctor Profile -->
+    <section id="doctor" class="py-24 bg-stone-50">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="glass-card rounded-3xl p-8 md:p-12 shadow-2xl border border-white/50 reveal bg-gradient-to-br from-white to-emerald-50/30">
+                <div class="flex flex-col md:flex-row gap-10 items-center">
+                    <div class="w-48 h-48 md:w-64 md:h-64 shrink-0 relative group">
+                        <div class="absolute inset-0 bg-emerald-500 rounded-full blur-xl opacity-20 group-hover:opacity-30 transition-opacity"></div>
+                        <img src="https://placehold.co/400x400/0F172A/FFFFFF/png?text=Dr.+Naveed" alt="Dr. Naveed Waddo" class="w-full h-full object-cover rounded-full border-4 border-white shadow-lg relative z-10">
+                    </div>
+                    <div class="text-center md:text-left flex-1">
+                        <h3 class="font-serif text-4xl font-bold text-stone-900 mb-2">Dr. Naveed Waddo</h3>
+                        <p class="text-emerald-700 font-bold uppercase tracking-wider text-sm mb-6">Ayurvedic Physician & General Medicine</p>
+                        <blockquote class="text-stone-600 mb-8 italic text-lg border-l-4 border-gold-400 pl-4 bg-white/50 py-2 rounded-r-lg">
+                            "My mission is to empower patients with the knowledge of Ayurveda, helping them achieve balance in body, mind, and spirit."
+                        </blockquote>
+                        <div class="flex flex-wrap justify-center md:justify-start gap-3">
+                            <span class="px-5 py-2 bg-white text-stone-700 rounded-lg text-sm font-semibold shadow-sm border border-stone-100">B.A.M.S</span>
+                            <span class="px-5 py-2 bg-white text-stone-700 rounded-lg text-sm font-semibold shadow-sm border border-stone-100">8+ Years Exp.</span>
+                            <span class="px-5 py-2 bg-emerald-600 text-white rounded-lg text-sm font-semibold shadow-sm shadow-emerald-200">Nadi Pariksha Expert</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20 reveal">
+                <h2 class="font-serif text-4xl md:text-5xl text-stone-900 font-bold mb-4">Our Services</h2>
+                <div class="w-24 h-1.5 bg-gradient-to-r from-emerald-400 to-gold-400 mx-auto rounded-full"></div>
+                <p class="mt-6 text-stone-600 text-lg">Comprehensive care rooted in tradition, delivered with care.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group bg-stone-50 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:bg-white border border-stone-100 hover:border-emerald-100 reveal">
+                    <div class="w-16 h-16 bg-emerald-100 text-emerald-700 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-gradient-to-br group-hover:from-emerald-500 group-hover:to-emerald-700 group-hover:text-white transition-all shadow-sm">
+                        <i data-lucide="stethoscope" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-stone-900 mb-2">General Consultation</h3>
+                    <p class="text-emerald-700 font-bold mb-3">₹350</p>
+                    <p class="text-stone-600 mb-6 text-sm leading-relaxed">Comprehensive diagnosis including Pulse diagnosis (Nadi Pariksha) and Prakriti analysis.</p>
+                    <a href="#contact" class="text-emerald-800 font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">Book Slot <i data-lucide="arrow-right" class="w-4 h-4 text-gold-500"></i></a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group bg-stone-50 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:bg-white border border-stone-100 hover:border-emerald-100 reveal">
+                    <div class="w-16 h-16 bg-gold-100 text-gold-600 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-gradient-to-br group-hover:from-gold-400 group-hover:to-gold-600 group-hover:text-white transition-all shadow-sm">
+                        <i data-lucide="sparkles" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-stone-900 mb-2">Panchakarma Detox</h3>
+                    <p class="text-emerald-700 font-bold mb-3">₹3,500</p>
+                    <p class="text-stone-600 mb-6 text-sm leading-relaxed">Full body purification therapies including Vamana, Virechana, and Basti treatments to reset your body.</p>
+                    <a href="#contact" class="text-emerald-800 font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">Book Slot <i data-lucide="arrow-right" class="w-4 h-4 text-gold-500"></i></a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group bg-stone-50 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:bg-white border border-stone-100 hover:border-emerald-100 reveal">
+                    <div class="w-16 h-16 bg-blue-100 text-blue-600 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-gradient-to-br group-hover:from-blue-500 group-hover:to-blue-700 group-hover:text-white transition-all shadow-sm">
+                        <i data-lucide="activity" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-stone-900 mb-2">Nursing Care</h3>
+                    <p class="text-emerald-700 font-bold mb-3">Custom Plans</p>
+                    <p class="text-stone-600 mb-6 text-sm leading-relaxed">Professional nursing support for post-operative care, elderly care, and chronic illness management.</p>
+                    <a href="#contact" class="text-emerald-800 font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">Inquire Now <i data-lucide="arrow-right" class="w-4 h-4 text-gold-500"></i></a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="group bg-stone-50 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:bg-white border border-stone-100 hover:border-emerald-100 reveal">
+                    <div class="w-16 h-16 bg-red-100 text-red-600 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-gradient-to-br group-hover:from-red-500 group-hover:to-red-700 group-hover:text-white transition-all shadow-sm">
+                        <i data-lucide="heart-pulse" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-stone-900 mb-2">Pain Management</h3>
+                    <p class="text-emerald-700 font-bold mb-3">Var. Therapies</p>
+                    <p class="text-stone-600 mb-6 text-sm leading-relaxed">Specialized Ayurvedic treatment for abdominal pain, joints, arthritis, and spondylitis.</p>
+                    <a href="#contact" class="text-emerald-800 font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">Book Slot <i data-lucide="arrow-right" class="w-4 h-4 text-gold-500"></i></a>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="group bg-stone-50 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:bg-white border border-stone-100 hover:border-emerald-100 reveal">
+                    <div class="w-16 h-16 bg-purple-100 text-purple-600 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-gradient-to-br group-hover:from-purple-500 group-hover:to-purple-700 group-hover:text-white transition-all shadow-sm">
+                        <i data-lucide="alert-circle" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-stone-900 mb-2">Acute Disorders</h3>
+                    <p class="text-emerald-700 font-bold mb-3">Emergency Care</p>
+                    <p class="text-stone-600 mb-6 text-sm leading-relaxed">Effective management of diarrhea, fever, gastric issues, and seasonal infections.</p>
+                    <a href="#contact" class="text-emerald-800 font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">Contact Us <i data-lucide="arrow-right" class="w-4 h-4 text-gold-500"></i></a>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="group bg-stone-50 rounded-2xl p-8 transition-all duration-300 hover:shadow-2xl hover:-translate-y-2 hover:bg-white border border-stone-100 hover:border-emerald-100 reveal">
+                    <div class="w-16 h-16 bg-teal-100 text-teal-600 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-gradient-to-br group-hover:from-teal-500 group-hover:to-teal-700 group-hover:text-white transition-all shadow-sm">
+                        <i data-lucide="smile" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-stone-900 mb-2">Skin Rejuvenation</h3>
+                    <p class="text-emerald-700 font-bold mb-3">From ₹800</p>
+                    <p class="text-stone-600 mb-6 text-sm leading-relaxed">Herbal facials and skin treatments using ancient formulas for glowing, healthy skin.</p>
+                    <a href="#contact" class="text-emerald-800 font-bold text-sm flex items-center gap-1 group-hover:gap-2 transition-all">Book Slot <i data-lucide="arrow-right" class="w-4 h-4 text-gold-500"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-24 bg-stone-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="font-serif text-3xl md:text-4xl text-stone-900 font-bold mb-16 text-center reveal">What Our Patients Say</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-200 reveal relative">
+                    <div class="absolute -top-4 left-8 text-6xl text-emerald-100 font-serif">"</div>
+                    <div class="flex text-gold-500 mb-4 relative z-10">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-stone-600 mb-6 italic relative z-10">"Dr. Naveed is very knowledgeable. The Panchakarma treatment worked wonders for my chronic back pain. Highly recommended for authentic Ayurveda."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-700 font-bold">R</div>
+                        <div>
+                            <p class="font-bold text-stone-900 text-sm">Rahul K.</p>
+                            <p class="text-xs text-stone-500">Hubli</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-200 reveal relative">
+                     <div class="absolute -top-4 left-8 text-6xl text-emerald-100 font-serif">"</div>
+                    <div class="flex text-gold-500 mb-4 relative z-10">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-stone-600 mb-6 italic relative z-10">"Very polite staff and clean clinic. The doctor gives enough time to understand the problem. The medicines prescribed were very effective."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-700 font-bold">S</div>
+                        <div>
+                            <p class="font-bold text-stone-900 text-sm">Sushma P.</p>
+                            <p class="text-xs text-stone-500">Dharwad</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-stone-200 reveal relative">
+                     <div class="absolute -top-4 left-8 text-6xl text-emerald-100 font-serif">"</div>
+                    <div class="flex text-gold-500 mb-4 relative z-10">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star-half" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-stone-600 mb-6 italic relative z-10">"Excellent consultation for digestive issues. Dr. Waddo's diet plan and simple remedies helped me recover quickly without heavy medication."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-emerald-100 rounded-full flex items-center justify-center text-emerald-700 font-bold">A</div>
+                        <div>
+                            <p class="font-bold text-stone-900 text-sm">Amit J.</p>
+                            <p class="text-xs text-stone-500">Keshawapur</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Timing -->
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Info -->
+                <div class="reveal">
+                    <h2 class="font-serif text-3xl md:text-4xl text-stone-900 font-bold mb-8">Visit Us</h2>
+                    
+                    <div class="space-y-8">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-emerald-50 rounded-full flex items-center justify-center text-emerald-700 shrink-0">
+                                <i data-lucide="map-pin" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-stone-900 mb-1">Address</h4>
+                                <p class="text-stone-600">Opposite Royal Enfield Showroom,<br>Keshawapur, Hubli, Karnataka 580023</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-emerald-50 rounded-full flex items-center justify-center text-emerald-700 shrink-0">
+                                <i data-lucide="clock" class="w-6 h-6"></i>
+                            </div>
+                            <div class="w-full">
+                                <h4 class="font-bold text-stone-900 mb-3">Operating Hours</h4>
+                                <div class="space-y-3 text-sm text-stone-600 w-full">
+                                    <div class="flex justify-between border-b border-stone-100 pb-2">
+                                        <span>Mon - Sat</span>
+                                        <span class="font-medium">10:00 AM - 02:00 PM</span>
+                                    </div>
+                                    <div class="flex justify-between border-b border-stone-100 pb-2">
+                                        <span>Mon - Sat (Evening)</span>
+                                        <span class="font-medium">06:00 PM - 10:00 PM</span>
+                                    </div>
+                                    <div class="flex justify-between">
+                                        <span>Sunday</span>
+                                        <span class="font-medium text-gold-600">11:00 AM - 01:00 PM</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-emerald-50 rounded-full flex items-center justify-center text-emerald-700 shrink-0">
+                                <i data-lucide="phone" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-stone-900 mb-1">Contact</h4>
+                                <p class="text-stone-600">+91 99999 99999</p>
+                                <p class="text-stone-600">info@waddoclinic.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div class="h-[400px] bg-stone-100 rounded-2xl overflow-hidden shadow-lg border border-stone-200 reveal">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3847.671392661331!2d75.1221!3d15.3647!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTXCsDIxJzUzLjAiTiA3NcKwMDcnMTkuNiJF!5e0!3m2!1sen!2sin!4v1633000000000!5m2!1sen!2sin" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        class="grayscale hover:grayscale-0 transition-all duration-500"
+                    ></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact" class="py-24 bg-nature-gradient text-white relative">
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div class="max-w-3xl mx-auto px-6 relative z-10 text-center">
+            <h2 class="font-serif text-3xl md:text-4xl text-white font-bold mb-6 reveal">Request an Appointment</h2>
+            <p class="text-emerald-100 mb-10 reveal">Fill out the form below and we will contact you shortly to confirm your slot.</p>
+
+            <form class="space-y-4 text-left reveal p-8 glass-dark rounded-2xl">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm text-emerald-100 mb-2">Full Name</label>
+                        <input type="text" class="w-full px-4 py-3 bg-white/10 border border-emerald-500/30 rounded-lg focus:outline-none focus:border-gold-500 focus:bg-white/20 text-white placeholder-emerald-200/30 transition-all" placeholder="John Doe">
+                    </div>
+                    <div>
+                        <label class="block text-sm text-emerald-100 mb-2">Phone Number</label>
+                        <input type="tel" class="w-full px-4 py-3 bg-white/10 border border-emerald-500/30 rounded-lg focus:outline-none focus:border-gold-500 focus:bg-white/20 text-white placeholder-emerald-200/30 transition-all" placeholder="+91 98765 43210">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm text-emerald-100 mb-2">Preferred Date & Time</label>
+                    <input type="datetime-local" class="w-full px-4 py-3 bg-white/10 border border-emerald-500/30 rounded-lg focus:outline-none focus:border-gold-500 focus:bg-white/20 text-white placeholder-emerald-200/30 transition-all [color-scheme:dark]">
+                </div>
+                <div>
+                    <label class="block text-sm text-emerald-100 mb-2">Message (Optional)</label>
+                    <textarea rows="3" class="w-full px-4 py-3 bg-white/10 border border-emerald-500/30 rounded-lg focus:outline-none focus:border-gold-500 focus:bg-white/20 text-white placeholder-emerald-200/30 transition-all" placeholder="Briefly describe your health concern..."></textarea>
+                </div>
+                <button type="button" class="w-full py-4 bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-white font-bold rounded-lg transition-all shadow-lg mt-4 transform hover:-translate-y-1">
+                    Submit Request
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-stone-400 py-12 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="text-center md:text-left">
+                    <div class="flex items-center gap-2 justify-center md:justify-start mb-2">
+                        <div class="w-6 h-6 bg-emerald-800 rounded flex items-center justify-center text-white font-serif text-xs">W</div>
+                        <h3 class="font-serif text-2xl text-stone-200 font-bold">Waddo Clinic</h3>
+                    </div>
+                    <p class="text-sm">Ayurvedic Excellence in Hubli.</p>
+                </div>
+                
+                <div class="flex gap-6">
+                    <a href="#" class="hover:text-emerald-500 transition-colors bg-stone-800 p-2 rounded-full"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="#" class="hover:text-emerald-500 transition-colors bg-stone-800 p-2 rounded-full"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="https://wa.me/919999999999" class="hover:text-emerald-500 transition-colors bg-stone-800 p-2 rounded-full"><i data-lucide="message-circle" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+            
+            <div class="border-t border-stone-800 mt-8 pt-8 text-center text-xs text-stone-500">
+                <p>&copy; 2024 Waddo Clinic. All rights reserved.</p>
+                <p class="mt-2">Opposite Royal Enfield Showroom, Keshawapur, Hubli, Karnataka.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // 1. Mobile Menu Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('open');
+            const isOpen = mobileMenu.classList.contains('open');
+            // Change icon logic if desired
+        }
+
+        menuBtn.addEventListener('click', toggleMenu);
+
+        // 2. Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-sm', 'py-3', 'border-b', 'border-stone-100');
+                navbar.classList.remove('py-4', 'glass-card');
+            } else {
+                navbar.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-sm', 'py-3', 'border-b', 'border-stone-100');
+                navbar.classList.add('py-4', 'glass-card');
+            }
+        });
+
+        // 3. Fade In Animation (Intersection Observer)
+        const revealElements = document.querySelectorAll('.reveal');
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    revealObserver.unobserve(entry.target); // Only animate once
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // 4. Generate Floating Particles
+        const particlesContainer = document.getElementById('particles-container');
+        for (let i = 0; i < 15; i++) {
+            const particle = document.createElement('div');
+            particle.classList.add('particle');
+            
+            // Random sizes and positions
+            const size = Math.random() * 20 + 10 + 'px';
+            particle.style.width = size;
+            particle.style.height = size;
+            particle.style.left = Math.random() * 100 + 'vw';
+            particle.style.animationDuration = Math.random() * 15 + 15 + 's'; // 15-30s duration
+            particle.style.animationDelay = Math.random() * 5 + 's';
+            
+            particlesContainer.appendChild(particle);
+        }
+    </script>
+</body>
+</html>
